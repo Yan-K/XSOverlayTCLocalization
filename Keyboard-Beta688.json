@@ -1,0 +1,402 @@
+{
+    "keyU": 73.1667,
+    "keyPadding": 4,
+    "keyHaptic": 2000,
+    "keyGroupsPadding": 10,
+
+    //Keycodes are actually ScanCodes, ref can be found at http://kbdlayout.info/
+    "keyboardGroups":
+    {
+        "mainGroup":
+        {
+            "ansiRows":
+            [
+                [
+                    {"keycode": "01", "color":"dark", "label": "esc"},
+                    {"spacer": true, "widthU": 0.63},
+                    {"keycode": "3B", "color":"dark", "label":"F1", "forceUpperCaseLabel": true},
+                    {"keycode": "3C", "color":"dark", "label":"F2", "forceUpperCaseLabel": true},
+                    {"keycode": "3D", "color":"dark", "label":"F3", "forceUpperCaseLabel": true},
+                    {"keycode": "3E", "color":"dark", "label":"F4", "forceUpperCaseLabel": true},
+                    {"spacer": true, "widthU": 0.63},
+                    {"keycode": "3F", "color":"dark", "label":"F5", "forceUpperCaseLabel": true},
+                    {"keycode": "40", "color":"dark", "label":"F6", "forceUpperCaseLabel": true},
+                    {"keycode": "41", "color":"dark", "label":"F7", "forceUpperCaseLabel": true},
+                    {"keycode": "42", "color":"dark", "label":"F8", "forceUpperCaseLabel": true},
+                    {"spacer": true, "widthU": 0.63},
+                    {"keycode": "43", "color":"dark", "label":"F9", "forceUpperCaseLabel": true},
+                    {"keycode": "44", "color":"dark", "label":"F10", "forceUpperCaseLabel": true},
+                    {"keycode": "57", "color":"dark", "label":"F11", "forceUpperCaseLabel": true},
+                    {"keycode": "58", "color":"dark", "label":"F12", "forceUpperCaseLabel": true}
+                ],
+                [
+                    {"keycode": "29"}, // tilde
+                    {"keycode": "02", "secondaryLabel":"ㄉ"},
+                    {"keycode": "03", "secondaryLabel":"ㄅ"},
+                    {"keycode": "04", "secondaryLabel":"ˇ"},
+                    {"keycode": "05", "secondaryLabel":"ˋ"},
+                    {"keycode": "06", "secondaryLabel":"ㄓ"},
+                    {"keycode": "07", "secondaryLabel":"ˊ"},
+                    {"keycode": "08", "secondaryLabel":"˙"},
+                    {"keycode": "09", "secondaryLabel":"ㄚ"},
+                    {"keycode": "0A", "secondaryLabel":"ㄞ"},
+                    {"keycode": "0B", "secondaryLabel":"ㄢ"},
+                    {"keycode": "0C", "secondaryLabel":"ㄦ"}, // -_ key
+                    {"keycode": "0D"}, // =+ key
+                    {"keycode": "0E", "widthU": 2, "color": "dark", "highlightColor": "error", "icon":"backspace", "audio":"backspace"}
+                ],
+                [
+                    {"keycode": "0F", "widthU": 1.5, "color": "dark", "icon":"tab"},
+                    {"keycode": "10", "secondaryLabel":"ㄆ"},
+                    {"keycode": "11", "secondaryLabel":"ㄊ"},
+                    {"keycode": "12", "secondaryLabel":"ㄍ"},
+                    {"keycode": "13", "secondaryLabel":"ㄐ"},
+                    {"keycode": "14", "secondaryLabel":"ㄔ"},
+                    {"keycode": "15", "secondaryLabel":"ㄗ"},
+                    {"keycode": "16", "secondaryLabel":"ㄧ"},
+                    {"keycode": "17", "secondaryLabel":"ㄛ"},
+                    {"keycode": "18", "secondaryLabel":"ㄟ"},
+                    {"keycode": "19", "secondaryLabel":"ㄣ"},
+                    {"keycode": "1A"}, // [{ key
+                    {"keycode": "1B"}, // ]} key
+                    {"keycode": "2B", "widthU": 1.5} // \| key
+                ],
+                [
+                    {"keycode": "3A", "widthU": 1.75, "color": "dark", "toggle": true, "icon":"caps"},
+                    {"keycode": "1E", "secondaryLabel":"ㄇ"},
+                    {"keycode": "1F", "secondaryLabel":"ㄋ"},
+                    {"keycode": "20", "secondaryLabel":"ㄎ"},
+                    {"keycode": "21", "secondaryLabel":"ㄑ"},
+                    {"keycode": "22", "secondaryLabel":"ㄕ"},
+                    {"keycode": "23", "secondaryLabel":"ㄘ"},
+                    {"keycode": "24", "secondaryLabel":"ㄨ"},
+                    {"keycode": "25", "secondaryLabel":"ㄜ"},
+                    {"keycode": "26", "secondaryLabel":"ㄠ"},
+                    {"keycode": "27", "secondaryLabel":"ㄤ"}, // ;: key
+                    {"keycode": "28"}, // '" key
+                    {"keycode": "1C", "widthU": 2.3, "color": "dark", "highlightColor": "confirm", "icon":"enter", "audio":"enter"}
+                ],
+                [
+                    {"keycode": "2A", "isDoubleTappable": true, "widthU": 2.25, "color": "dark", "sticky":true, "icon": "up"},
+                    {"keycode": "2C", "secondaryLabel":"ㄈ"},
+                    {"keycode": "2D", "secondaryLabel":"ㄌ"},
+                    {"keycode": "2E", "secondaryLabel":"ㄏ"},
+                    {"keycode": "2F", "secondaryLabel":"ㄒ"},
+                    {"keycode": "30", "secondaryLabel":"ㄖ"},
+                    {"keycode": "31", "secondaryLabel":"ㄙ"},
+                    {"keycode": "32", "secondaryLabel":"ㄩ"},
+                    {"keycode": "33", "secondaryLabel":"ㄝ"},
+                    {"keycode": "34", "secondaryLabel":"ㄡ"},
+                    {"keycode": "35", "secondaryLabel":"ㄥ"}, // /? key
+                    {"keycode": "36", "isDoubleTappable": true, "widthU": 2.85, "color": "dark", "sticky":true, "icon": "up"}
+                ],
+                [
+                    {"keycode": "LCONTROL", "widthU": 1.5, "color": "dark", "sticky":true, "label": "ctrl"},
+                    {"keycode": "E05B", "color": "dark", "icon":"windows", "sticky":true},
+                    {"keycode": "LMENU", "isDoubleTappable": true, "widthU": 1.5,  "color": "dark", "sticky":true, "label": "alt"}, // LAlt Key
+                    {"keycode": "39", "widthU": 6.315, "icon":"spacebar", "audio":"spacebar"},
+                    {"keycode": "RMENU", "isDoubleTappable": true, "widthU": 1.5, "color": "dark", "sticky":true, "label": "alt"}, // RAlt Key
+                    {"keycode": "E05C", "color": "dark", "sticky":true, "icon":"windows"},
+                    {"keycode": "E05D", "color": "dark", "icon":"context"}, // Context menu key
+                    {"keycode": "RCONTROL", "widthU": 1.55, "color": "dark", "sticky":true, "label": "ctrl"}
+                ]
+            ],
+            "isoRows":
+            [
+                [
+                    {"keycode": "01", "color":"dark", "label": "esc"},
+                    {"spacer": true, "widthU": 0.63},
+                    {"keycode": "3B", "color":"dark", "label":"F1"},
+                    {"keycode": "3C", "color":"dark", "label":"F2"},
+                    {"keycode": "3D", "color":"dark", "label":"F3"},
+                    {"keycode": "3E", "color":"dark", "label":"F4"},
+                    {"spacer": true, "widthU": 0.63},
+                    {"keycode": "3F", "color":"dark", "label":"F5"},
+                    {"keycode": "40", "color":"dark", "label":"F6"},
+                    {"keycode": "41", "color":"dark", "label":"F7"},
+                    {"keycode": "42", "color":"dark", "label":"F8"},
+                    {"spacer": true, "widthU": 0.63},
+                    {"keycode": "43", "color":"dark", "label":"F9"},
+                    {"keycode": "44", "color":"dark", "label":"F10"},
+                    {"keycode": "57", "color":"dark", "label":"F11"},
+                    {"keycode": "58", "color":"dark", "label":"F12"}
+                ],
+                [
+                    {"keycode": "29"}, // tilde
+                    {"keycode": "02", "secondaryLabel":"ㄉ"},
+                    {"keycode": "03", "secondaryLabel":"ㄅ"},
+                    {"keycode": "04", "secondaryLabel":"ˇ"},
+                    {"keycode": "05", "secondaryLabel":"ˋ"},
+                    {"keycode": "06", "secondaryLabel":"ㄓ"},
+                    {"keycode": "07", "secondaryLabel":"ˊ"},
+                    {"keycode": "08", "secondaryLabel":"˙"},
+                    {"keycode": "09", "secondaryLabel":"ㄚ"},
+                    {"keycode": "0A", "secondaryLabel":"ㄞ"},
+                    {"keycode": "0B", "secondaryLabel":"ㄢ"},
+                    {"keycode": "0C", "secondaryLabel":"ㄦ"}, // -_ key
+                    {"keycode": "0D"}, // =+ key
+                    {"keycode": "0E", "widthU": 2, "color": "dark", "highlightColor": "error", "icon":"backspace", "audio":"backspace"}
+                ],
+                [
+                    {"keycode": "0F", "widthU": 1.5, "color": "dark", "icon":"tab"},
+                    {"keycode": "10", "secondaryLabel":"ㄆ"},
+                    {"keycode": "11", "secondaryLabel":"ㄊ"},
+                    {"keycode": "12", "secondaryLabel":"ㄍ"},
+                    {"keycode": "13", "secondaryLabel":"ㄐ"},
+                    {"keycode": "14", "secondaryLabel":"ㄔ"},
+                    {"keycode": "15", "secondaryLabel":"ㄗ"},
+                    {"keycode": "16", "secondaryLabel":"ㄧ"},
+                    {"keycode": "17", "secondaryLabel":"ㄛ"},
+                    {"keycode": "18", "secondaryLabel":"ㄟ"},
+                    {"keycode": "19", "secondaryLabel":"ㄣ"},
+                    {"keycode": "1A"}, // [{ key
+                    {"keycode": "1B"}, // ]} key
+                    {"keycode": "1C", "widthU": 1.3, "heightU": 2.055, "color": "dark", "highlightColor": "confirm", "icon":"enter", "audio":"enter"}
+                ],
+                [
+                    {"keycode": "3A", "widthU": 1.5, "color": "dark", "toggle": true, "icon":"caps"},
+                    {"keycode": "1E", "secondaryLabel":"ㄇ"},
+                    {"keycode": "1F", "secondaryLabel":"ㄋ"},
+                    {"keycode": "20", "secondaryLabel":"ㄎ"},
+                    {"keycode": "21", "secondaryLabel":"ㄑ"},
+                    {"keycode": "22", "secondaryLabel":"ㄕ"},
+                    {"keycode": "23", "secondaryLabel":"ㄘ"},
+                    {"keycode": "24", "secondaryLabel":"ㄨ"},
+                    {"keycode": "25", "secondaryLabel":"ㄜ"},
+                    {"keycode": "26", "secondaryLabel":"ㄠ"},
+                    {"keycode": "27", "secondaryLabel":"ㄤ"}, // ;: key
+                    {"keycode": "28"}, // '" key
+                    {"keycode": "2B"}, // \| key
+                    {"spacer": true, "widthU": 1.3}
+                ],
+                [
+                    {"keycode": "2A", "isDoubleTappable": true, "widthU": 1.5, "color": "dark", "sticky":true, "icon": "up"},
+                    {"keycode": "56"}, // OEM 102
+                    {"keycode": "2C", "secondaryLabel":"ㄈ"},
+                    {"keycode": "2D", "secondaryLabel":"ㄌ"},
+                    {"keycode": "2E", "secondaryLabel":"ㄏ"},
+                    {"keycode": "2F", "secondaryLabel":"ㄒ"},
+                    {"keycode": "30", "secondaryLabel":"ㄖ"},
+                    {"keycode": "31", "secondaryLabel":"ㄙ"},
+                    {"keycode": "32", "secondaryLabel":"ㄩ"},
+                    {"keycode": "33", "secondaryLabel":"ㄝ"},
+                    {"keycode": "34", "secondaryLabel":"ㄡ"},
+                    {"keycode": "35", "secondaryLabel":"ㄥ"}, // /? key
+                    {"keycode": "36", "isDoubleTappable": true, "widthU": 2.366, "color": "dark", "sticky":true, "icon": "up"}
+                ],
+                [
+                    {"keycode": "LCONTROL", "widthU": 1.5, "color": "dark", "sticky":true, "label": "ctrl"},
+                    {"keycode": "E05B", "color": "dark", "icon":"windows", "sticky":true},
+                    {"keycode": "LMENU", "isDoubleTappable": true, "widthU": 1.5,  "color": "dark", "sticky":true, "label": "alt"}, // LAlt Key
+                    {"keycode": "39", "widthU": 6.315, "icon":"spacebar", "audio":"spacebar"},
+                    {"keycode": "RMENU", "isDoubleTappable": true, "widthU": 1.5, "color": "dark", "sticky":true, "label": "alt"}, // RAlt Key
+                    {"keycode": "E05C", "color": "dark", "sticky":true, "icon":"windows"},
+                    {"keycode": "E05D", "color": "dark", "icon":"context"}, // Context menu key
+                    {"keycode": "RCONTROL", "widthU": 1.5, "color": "dark", "sticky":true, "label": "ctrl"}
+                ]
+            ],
+            "jisRows":
+            [
+                [
+                    {"keycode": "01", "color":"dark", "label": "esc"},
+                    {"spacer": true, "widthU": 0.645},
+                    {"keycode": "3B", "color":"dark", "label":"F1"},
+                    {"keycode": "3C", "color":"dark", "label":"F2"},
+                    {"keycode": "3D", "color":"dark", "label":"F3"},
+                    {"keycode": "3E", "color":"dark", "label":"F4"},
+                    {"spacer": true, "widthU": 0.645},
+                    {"keycode": "3F", "color":"dark", "label":"F5"},
+                    {"keycode": "40", "color":"dark", "label":"F6"},
+                    {"keycode": "41", "color":"dark", "label":"F7"},
+                    {"keycode": "42", "color":"dark", "label":"F8"},
+                    {"spacer": true, "widthU": 0.645},
+                    {"keycode": "43", "color":"dark", "label":"F9"},
+                    {"keycode": "44", "color":"dark", "label":"F10"},
+                    {"keycode": "57", "color":"dark", "label":"F11"},
+                    {"keycode": "58", "color":"dark", "label":"F12"}
+                ],
+                [
+                    {"keycode": "29"}, // tilde
+                    {"keycode": "02", "secondaryLabel": "ぬ"},
+                    {"keycode": "03", "secondaryLabel": "ふ"},
+                    {"keycode": "04", "secondaryLabel": "あ"},
+                    {"keycode": "05", "secondaryLabel": "う"},
+                    {"keycode": "06", "secondaryLabel": "え"},
+                    {"keycode": "07", "secondaryLabel": "お"},
+                    {"keycode": "08", "secondaryLabel": "や"},
+                    {"keycode": "09", "secondaryLabel": "ゆ"},
+                    {"keycode": "0A", "secondaryLabel": "よ"},
+                    {"keycode": "0B", "secondaryLabel": "わ"},
+                    {"keycode": "0C", "secondaryLabel": "ほ"}, // -_ key
+                    {"keycode": "0D", "secondaryLabel": "へ"}, // =+ key
+                    {"keycode": "7D", "label": "¥", "secondaryLabel": "ー"},
+                    {"keycode": "0E", "widthU": 1, "color": "dark", "highlightColor": "error", "icon":"backspace", "audio":"backspace"}
+                ],
+                [
+                    {"keycode": "0F", "widthU": 1.55, "color": "dark", "icon":"tab"},
+                    {"keycode": "10", "secondaryLabel": "た"},
+                    {"keycode": "11", "secondaryLabel": "て"},
+                    {"keycode": "12", "secondaryLabel": "い"},
+                    {"keycode": "13", "secondaryLabel": "す"},
+                    {"keycode": "14", "secondaryLabel": "か"},
+                    {"keycode": "15", "secondaryLabel": "ん"},
+                    {"keycode": "16", "secondaryLabel": "な"},
+                    {"keycode": "17", "secondaryLabel": "に"},
+                    {"keycode": "18", "secondaryLabel": "ら"},
+                    {"keycode": "19", "secondaryLabel": "せ"},
+                    {"keycode": "1A"}, // [{ key
+                    {"keycode": "1B"}, // ]} key
+                    {"keycode": "2B", "secondaryLabel": "む", "widthU": 1.5} // \| key
+                ],
+                [
+                    {"keycode": "3A", "widthU": 1.75, "color": "dark", "toggle": true, "icon":"caps", "secondaryLabel": "英数"},
+                    {"keycode": "1E", "secondaryLabel": "ち"},
+                    {"keycode": "1F", "secondaryLabel": "と"},
+                    {"keycode": "20", "secondaryLabel": "し"},
+                    {"keycode": "21", "secondaryLabel": "は"},
+                    {"keycode": "22", "secondaryLabel": "き"},
+                    {"keycode": "23", "secondaryLabel": "く"},
+                    {"keycode": "24", "secondaryLabel": "ま"},
+                    {"keycode": "25", "secondaryLabel": "の"},
+                    {"keycode": "26", "secondaryLabel": "り"},
+                    {"keycode": "27", "secondaryLabel": "れ"}, // ;: key
+                    {"keycode": "28", "secondaryLabel": "け"}, // '" key
+                    {"keycode": "1C", "widthU": 2.365, "color": "dark", "highlightColor": "confirm", "icon":"enter", "audio":"enter"}
+                ],
+                [
+                    {"keycode": "2A", "isDoubleTappable": true, "widthU": 2, "color": "dark", "sticky":true, "icon": "up"},
+                    {"keycode": "2C", "secondaryLabel": "つ"},
+                    {"keycode": "2D", "secondaryLabel": "さ"},
+                    {"keycode": "2E", "secondaryLabel": "そ"},
+                    {"keycode": "2F", "secondaryLabel": "ひ"},
+                    {"keycode": "30", "secondaryLabel": "こ"},
+                    {"keycode": "31", "secondaryLabel": "み"},
+                    {"keycode": "32", "secondaryLabel": "も"},
+                    {"keycode": "33", "secondaryLabel": "ね"},
+                    {"keycode": "34", "secondaryLabel": "る"},
+                    {"keycode": "35", "secondaryLabel": "め"}, // /? key
+                    {"keycode": "OEM_102", "label": "\\", "secondaryLabel": "ろ"},
+                    {"keycode": "36", "isDoubleTappable": true, "widthU": 2.125, "color": "dark", "sticky":true, "icon": "up"}
+                ],
+                [
+                    {"keycode": "LCONTROL", "widthU": 1, "color": "dark", "sticky":true, "label": "ctrl"},
+                    {"keycode": "E05B", "color": "dark", "icon":"windows", "sticky":true},
+                    {"keycode": "LMENU", "isDoubleTappable": true, "widthU": 1,  "color": "dark", "sticky":true, "label": "alt"}, // LAlt Key
+                    {"keycode": "7B", "label": "無変換", "widthU": 1.5, "color": "dark"},
+                    {"keycode": "39", "widthU": 4.8, "icon":"spacebar", "audio":"spacebar"},
+                    {"keycode": "79", "label": "変換", "widthU": 1.5, "color": "dark"},
+                    {"keycode": "70", "label": "カタカナ<br>ひらがな", "widthU": 1.5, "color": "dark"},
+                    {"keycode": "RMENU", "isDoubleTappable": true, "widthU": 1, "color": "dark", "sticky":true, "label": "alt"}, // RAlt Key
+                    {"keycode": "E05D", "color": "dark", "icon":"context"}, // Context menu key
+                    {"keycode": "RCONTROL", "widthU": 1, "color": "dark", "sticky":true, "label": "ctrl"}
+                ]
+            ]
+        },
+        "navigationGroup":
+        {
+            "rows":
+            [
+                [
+                    {"keycode": "54", "label":"PRNT", "fontSize":20},
+                    {"keycode": "46", "label":"SCRLK", "fontSize":20},
+                    {"keycode": "E11D", "label":"PAUSE", "fontSize":20}
+                ],
+                [
+                    {"keycode": "E052", "label":"INS", "fontSize":20},
+                    {"keycode": "E047", "label":"HOME", "fontSize":20},
+                    {"keycode": "E049", "label":"PGUP", "fontSize":20}
+                ],
+                [
+                    {"keycode": "E053", "label":"DEL", "fontSize":20},
+                    {"keycode": "E04F", "label":"END", "fontSize":20},
+                    {"keycode": "E051", "label":"PGDN", "fontSize":20}
+                ],
+                [
+                    {"keycode": "", "icon":"copy", "fontSize":20},
+                    {"spacer": true},
+                    {"keycode": "", "icon":"paste", "fontSize":20}
+                ],
+                [
+                    {"spacer": true},
+                    {"keycode": "E048", "icon":"up"},
+                    {"spacer": true}
+                ],
+                [
+                    {"keycode": "E04B", "icon":"left"},
+                    {"keycode": "E050", "icon":"down"},
+                    {"keycode": "E04D", "icon":"right"}
+                ]
+            ]
+        },
+        "minimalNavigationGroup":
+        {
+            "rows":
+            [
+                [
+                    {"keycode": "54", "label":"PRNT", "fontSize":20},
+                    {"keycode": "E052", "label":"INS", "fontSize":20}
+                ],
+                [
+                    {"keycode": "E04B", "icon":"left"},
+                    {"keycode": "E053", "label":"DEL", "fontSize":20}
+                ],
+                [
+                    {"keycode": "E04D", "icon":"right"},
+                    {"keycode": "E047", "label":"HOME", "fontSize":20}
+
+                ],
+                [
+                    {"keycode": "E048", "icon":"up"},
+                    {"keycode": "E049", "label":"PGUP", "fontSize":20}
+
+                ],
+                [
+                    {"keycode": "E050", "icon":"down"},
+                    {"keycode": "E051", "label":"PGDN", "fontSize":20}
+                ],
+                [
+                    {"keycode": "", "icon":"copy", "fontSize":20},
+                    {"keycode": "", "icon":"paste", "fontSize":20}
+                ]
+            ]
+        },
+        "numpadGroup":
+        {
+            "rows":
+            [
+                [
+                    {"spacer": true}
+                ],
+                [
+                    {"keycode": "NUMLOCK",  "useVirtualKeyCode": true, "label":"NUM<br>LK", "fontSize":20},
+                    {"keycode": "DIVIDE",   "useVirtualKeyCode": true, "label": "/"},
+                    {"keycode": "MULTIPLY", "useVirtualKeyCode": true, "label": "*"},
+                    {"keycode": "SUBTRACT", "useVirtualKeyCode": true, "label": "-"}
+                ],
+                [
+                    {"keycode": "NUMPAD7",  "useVirtualKeyCode": true, "label": "7"},
+                    {"keycode": "NUMPAD8",  "useVirtualKeyCode": true, "label": "8", "secondaryLabel": "⯅"},
+                    {"keycode": "NUMPAD9",  "useVirtualKeyCode": true, "label": "9"},
+                    {"keycode": "ADD",      "useVirtualKeyCode": true, "label": "+", "heightU": 2.055}
+                ],
+                [
+                    {"keycode": "NUMPAD4",  "useVirtualKeyCode": true, "label": "4", "secondaryLabel": "⯇"},
+                    {"keycode": "NUMPAD5",  "useVirtualKeyCode": true, "label": "5"},
+                    {"keycode": "NUMPAD6",  "useVirtualKeyCode": true, "label": "6", "secondaryLabel": "⯈"},
+                    {"spacer": true}
+                ],
+                [
+                    {"keycode": "NUMPAD1",  "useVirtualKeyCode": true, "label": "1"},
+                    {"keycode": "NUMPAD2",  "useVirtualKeyCode": true, "label": "2", "secondaryLabel": "⯆"},
+                    {"keycode": "NUMPAD3",  "useVirtualKeyCode": true, "label": "3"},
+                    {"keycode": "RETURN",   "useVirtualKeyCode": true, "icon":"enter", "heightU": 2.055}
+                ],
+                [
+                    {"keycode": "NUMPAD0",  "useVirtualKeyCode": true, "label": "0", "widthU": 2.055},
+                    {"keycode": "DECIMAL",  "useVirtualKeyCode": true, "label": "."},
+                    {"spacer": true}
+                ]
+            ]
+        }
+    }
+}

@@ -80,14 +80,14 @@
                     {"keycode": "2A", "isDoubleTappable": true, "width": 2.25, "color": "dark", "sticky":true, "icon": "up", "iconSize":38},
                     {"keycode": "2C", "secondaryLabel":"ㄈ", "respectCapsLock": true},
                     {"keycode": "2D", "secondaryLabel":"ㄌ", "respectCapsLock": true},
-                    {"keycode": "2E"  , "secondaryLabel":"ㄏ", "respectCapsLock": true},
-                    {"keycode": "2F"  , "secondaryLabel":"ㄒ", "respectCapsLock": true},
-                    {"keycode": "30" , "secondaryLabel":"ㄖ", "respectCapsLock": true},
-                    {"keycode": "31" , "secondaryLabel":"ㄙ", "respectCapsLock": true},
-                    {"keycode": "32" , "secondaryLabel":"ㄩ", "respectCapsLock": true},
-                    {"keycode": "33" , "secondaryLabel":"ㄝ"},
-                    {"keycode": "34" , "secondaryLabel":"ㄡ"},
-                    {"keycode": "35" , "secondaryLabel":"ㄥ"}, // /? key
+                    {"keycode": "2E", "secondaryLabel":"ㄏ", "respectCapsLock": true},
+                    {"keycode": "2F", "secondaryLabel":"ㄒ", "respectCapsLock": true},
+                    {"keycode": "30", "secondaryLabel":"ㄖ", "respectCapsLock": true},
+                    {"keycode": "31", "secondaryLabel":"ㄙ", "respectCapsLock": true},
+                    {"keycode": "32", "secondaryLabel":"ㄩ", "respectCapsLock": true},
+                    {"keycode": "33", "secondaryLabel":"ㄝ"},
+                    {"keycode": "34", "secondaryLabel":"ㄡ"},
+                    {"keycode": "35", "secondaryLabel":"ㄥ"}, // /? key
                     {"keycode":"36", "isDoubleTappable": true, "width": 2.85, "color": "dark", "sticky":true, "icon": "up", "iconSize":38}
                 ],
                 [
@@ -174,14 +174,14 @@
                     {"keycode": "56"}, // OEM 102
                     {"keycode": "2C", "secondaryLabel":"ㄈ", "respectCapsLock": true},
                     {"keycode": "2D", "secondaryLabel":"ㄌ", "respectCapsLock": true},
-                    {"keycode": "2E"  , "secondaryLabel":"ㄏ", "respectCapsLock": true},
-                    {"keycode": "2F"  , "secondaryLabel":"ㄒ", "respectCapsLock": true},
-                    {"keycode": "30" , "secondaryLabel":"ㄖ", "respectCapsLock": true},
-                    {"keycode": "31" , "secondaryLabel":"ㄙ", "respectCapsLock": true},
-                    {"keycode": "32" , "secondaryLabel":"ㄩ", "respectCapsLock": true},
-                    {"keycode": "33" , "secondaryLabel":"ㄝ"},
-                    {"keycode": "34" , "secondaryLabel":"ㄡ"},
-                    {"keycode": "35" , "secondaryLabel":"ㄥ"}, // /? key
+                    {"keycode": "2E", "secondaryLabel":"ㄏ", "respectCapsLock": true},
+                    {"keycode": "2F", "secondaryLabel":"ㄒ", "respectCapsLock": true},
+                    {"keycode": "30", "secondaryLabel":"ㄖ", "respectCapsLock": true},
+                    {"keycode": "31", "secondaryLabel":"ㄙ", "respectCapsLock": true},
+                    {"keycode": "32", "secondaryLabel":"ㄩ", "respectCapsLock": true},
+                    {"keycode": "33", "secondaryLabel":"ㄝ"},
+                    {"keycode": "34", "secondaryLabel":"ㄡ"},
+                    {"keycode": "35", "secondaryLabel":"ㄥ"}, // /? key
                     {"keycode": "36", "isDoubleTappable": true, "width": 2.366, "color": "dark", "sticky":true, "icon": "up", "iconSize":38}
                 ],
                 [
