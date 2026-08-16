@@ -1,7 +1,7 @@
 # XSOverlay 注音鍵盤
 XSOverlay Zhuyin Keyboard Layout<br>
 2026/08/16 Update: 支援 Beta 688 版本。<br>
-感謝各位兩年來的愛戴！XSOverlay 625 開始的版本已將繁體中文內建rr至軟體內，此 Repo 僅維護和提供注音鍵盤<br>
+感謝各位兩年來的愛戴！XSOverlay 625 開始的版本已將繁體中文內建至軟體內，此 Repo 僅維護和提供注音鍵盤<br>
 
 <p align="center">
 	<img src="Keyboard1.png" />
