@@ -31,8 +31,8 @@
                 ],
                 [
                     {"keycode": "29"}, // tilde
-                    {"keycode": "02", "secondaryLabel":"ㄉ"},
-                    {"keycode": "03", "secondaryLabel":"ㄅ"},
+                    {"keycode": "02", "secondaryLabel":"ㄅ"},
+                    {"keycode": "03", "secondaryLabel":"ㄉ"},
                     {"keycode": "04", "secondaryLabel":"ˇ"},
                     {"keycode": "05", "secondaryLabel":"ˋ"},
                     {"keycode": "06", "secondaryLabel":"ㄓ"},
