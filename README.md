@@ -2,7 +2,7 @@
 
 Traditional Chinese Zhuyin Keyboard Layout for XSOverlay
 
-> **2026/12/06 更新：支援 XSOverlay 正式版 Build 702 與 Beta Build 716，新增自動安裝**
+> **2026/12/16 更新：支援 XSOverlay 正式版 Build 731**
 
 XSOverlay 自 Build 625 起已內建繁體中文介面。
 本專案目前僅提供與維護 **注音鍵盤配置**。
@@ -17,7 +17,7 @@ XSOverlay 自 Build 625 起已內建繁體中文介面。
 2. **完全關閉 XSOverlay**
 3. 雙擊 `Install.bat`
 
-安裝程式會自動找到 Steam 與 XSOverlay 的安裝位置，判斷你使用的是正式版還是 Beta，
+安裝程式會自動找到 Steam 與 XSOverlay 的安裝位置，
 並把原本的鍵盤備份成 `Keyboard.json.bak`。
 
 > [!NOTE]
@@ -33,21 +33,18 @@ XSOverlay 自 Build 625 起已內建繁體中文介面。
 
 ## 手動安裝
 
-### 1. 選擇你的 XSOverlay 版本
+### 1. 確認版本
 
-| XSOverlay 版本    | 使用檔案                      | 鍵盤資料夾                                                   |
-| --------------- | ------------------------- | ------------------------------------------------------- |
-| 正式版 Build 702   | `Keyboard-Stable702.json` | `XSOverlay_Data\StreamingAssets\Plugins\KeyboardLayout` |
-| Beta Build 716  | `Keyboard-Beta716.json`   | `SharedAssets\Plugins\KeyboardLayout`                   |
-
-如果你**沒有在 Steam 手動切換 Beta**，請使用正式版的 `Keyboard-Stable702.json`。
+| XSOverlay 版本    | 使用檔案                      | 鍵盤資料夾                                 |
+| --------------- | ------------------------- | ------------------------------------- |
+| 正式版 Build 731   | `Keyboard-Stable731.json` | `SharedAssets\Plugins\KeyboardLayout` |
 
 ### 2. 改名為 `Keyboard.json`
 
 將選擇的檔案重新命名成 `Keyboard.json`，例如：
 
 ```text
-Keyboard-Stable702.json
+Keyboard-Stable731.json
 ↓
 Keyboard.json
 ```
@@ -57,7 +54,7 @@ Keyboard.json
 
 > [!NOTE]
 > 如果 Windows 沒有顯示 `.json` 副檔名，
-> 只要把 `Keyboard-Stable702` 或 `Keyboard-Beta716` 改成 `Keyboard` 即可。
+> 只要把 `Keyboard-Stable731` 改成 `Keyboard` 即可。
 
 ### 3. 找到 XSOverlay 安裝資料夾
 
@@ -88,7 +85,7 @@ Windows 詢問是否覆蓋時，選擇 **「取代目的地中的檔案」**。
 ## 沒有生效？
 
 * 檔名是否為 `Keyboard.json`（不是 `Keyboard.json.json`）
-* 是否選對 XSOverlay 版本與鍵盤資料夾
+* 是否放進正確的鍵盤資料夾
 * 覆蓋後是否有完全關閉並重新啟動 XSOverlay
 
 ## 還原成原本的鍵盤

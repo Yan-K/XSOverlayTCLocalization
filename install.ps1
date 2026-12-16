@@ -12,10 +12,9 @@ param(
 $ErrorActionPreference = 'Stop'
 $AppId = '1173510'
 
-# 每個鍵盤資料夾位置對應的配置檔，新版結構放前面
+# 每個鍵盤資料夾位置對應的配置檔
 $Layouts = @(
-    @{ Dir = 'SharedAssets\Plugins\KeyboardLayout';               File = 'Keyboard-Beta716.json';   Name = 'Beta Build 716 以後' },
-    @{ Dir = 'XSOverlay_Data\StreamingAssets\Plugins\KeyboardLayout'; File = 'Keyboard-Stable702.json'; Name = '正式版 Build 702' }
+    @{ Dir = 'SharedAssets\Plugins\KeyboardLayout'; File = 'Keyboard-Stable731.json'; Name = 'Build 731 以後' }
 )
 
 function Write-Step($msg)  { Write-Host "  $msg" }
